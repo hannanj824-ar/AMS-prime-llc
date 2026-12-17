@@ -371,7 +371,7 @@
     document.addEventListener("DOMContentLoaded", () => {
       const container = document.getElementById("workwearGrid");
       if (container && typeof getAllProducts === "function") {
-        const items = getAllProducts().filter(p => p.category === "workwear-coveralls");
+        const items = getProductsByCategory("industrial-uniforms");
         container.innerHTML = items.map(p => generateProductCardHTML(p)).join("");
       }
     });

@@ -327,7 +327,7 @@
     document.addEventListener("DOMContentLoaded", () => {
       const container = document.getElementById("chefGrid");
       if (container && typeof getAllProducts === "function") {
-        const chefIds = ["chef-uniform", "chef-coat", "table-napkin"];
+        const chefIds = ["chef-uniform", "chef-apron", "chef-coat", "restaurant-service-uniform", "table-napkin"];
         const chefItems = getAllProducts().filter(p => chefIds.includes(p.id));
         container.innerHTML = chefItems.map(p => generateProductCardHTML(p)).join("");
       }

@@ -350,7 +350,7 @@
     document.addEventListener("DOMContentLoaded", () => {
       const container = document.getElementById("companyGrid");
       if (container && typeof getAllProducts === "function") {
-        const companyIds = ["company-uniform", "tshirt-pants", "cargo-pants"];
+        const companyIds = ["company-uniform", "corporate-admin-uniform", "polo-tshirts", "outerwear-jacket", "hotel-concierge-uniform"];
         const companyItems = getAllProducts().filter(p => companyIds.includes(p.id));
         container.innerHTML = companyItems.map(p => generateProductCardHTML(p)).join("");
       }
